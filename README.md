@@ -1,5 +1,8 @@
 # GymAI Planner
 
+En esta app podras crear tus rutinas de gym de manera correcta y a tu estilo.
+
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
